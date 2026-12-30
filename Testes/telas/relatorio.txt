@@ -1,0 +1,14 @@
+ok     clique posiciona o porta-avioes em A1
+ok     tecla R gira
+ok     navio encostado e recusado
+ok     clique posiciona o encouracado em A3, vertical
+ok     com outro navio selecionado, o clique retira o navio tocado, como no original
+ok     setas e Enter posicionam em B2
+       tiro na casa 55 (tiros=1)
+ok     clique atira em F6
+ok     o inimigo responde
+batalha: 8,1 ms por quadro, 542x600 px, ppi 96
+naufragio salvo, tiro 6
+fim=True tiros=32/32 acertos=7/17 naufragio=True
+salva italiano: 8,8 ms por quadro, 542x620 px, ppi 96
+ok

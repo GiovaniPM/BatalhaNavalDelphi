@@ -1,0 +1,70 @@
+﻿Checking project dependencies...
+Building BatalhaNaval.dproj (Debug, Win32)
+brcc32 command line for "BatalhaNaval.vrc"
+  c:\program files (x86)\embarcadero\studio\23.0\bin\cgrc.exe -c65001 BatalhaNaval.vrc -foBatalhaNaval.res 
+dcc32 command line for "BatalhaNaval.dpr"
+  c:\program files (x86)\embarcadero\studio\23.0\bin\dcc32.exe -$O- -$W+ -$R+ -$Q+ --no-config -B -Q -TX.exe 
+  -AGenerics.Collections=System.Generics.Collections;Generics.Defaults=System.Generics.Defaults;WinTypes=Winapi.Windows;WinProcs=Winapi.Windows;
+  DbiTypes=BDE;DbiProcs=BDE;DbiErrs=BDE -DDEBUG;;FRAMEWORK_VCL -I"c:\program files (x86)\embarcadero\studio\23.0\lib\Win32\release";
+  C:\Users\giova\OneDrive\Documents\Embarcadero\Studio\23.0\Imports;C:\Users\giova\OneDrive\Documents\Embarcadero\Studio\23.0\Imports\Win32;"c:\program 
+  files (x86)\embarcadero\studio\23.0\Imports";C:\Users\Public\Documents\Embarcadero\Studio\23.0\Dcp;"c:\program files 
+  (x86)\embarcadero\studio\23.0\include";C:\Users\giova\OneDrive\Documents\Embarcadero\Studio\23.0\CatalogRepository\ChatGPTWizard;
+  C:\Users\giova\OneDrive\Documents\Embarcadero\Studio\23.0\CatalogRepository\Python4Delphi-12\Source;
+  C:\Users\giova\OneDrive\Documents\Embarcadero\Studio\23.0\CatalogRepository\Python4Delphi-12\Source\vcl;
+  C:\Users\giova\OneDrive\Documents\Embarcadero\Studio\23.0\CatalogRepository\Python4Delphi-12\Source\fmx;
+  C:\Users\giova\OneDrive\Documents\Embarcadero\Studio\23.0\CatalogRepository\PythonEnvironments-12\src;
+  C:\Users\giova\OneDrive\Documents\Embarcadero\Studio\23.0\CatalogRepository\PythonEnvironments-12\src\AddOn;
+  C:\Users\giova\OneDrive\Documents\Embarcadero\Studio\23.0\CatalogRepository\PythonEnvironments-12\src\Embeddable;src\Embeddable\Res;
+  C:\Users\giova\OneDrive\Documents\Embarcadero\Studio\23.0\CatalogRepository\PythonEnvironments-12\src\Project;
+  C:\Users\giova\OneDrive\Documents\Embarcadero\Studio\23.0\CatalogRepository\PythonEnvironments-12\src\Project\IDE;
+  C:\Users\giova\OneDrive\Documents\Embarcadero\Studio\23.0\CatalogRepository\PythonEnvironments-12\src\Tools;
+  C:\Users\giova\OneDrive\Documents\Embarcadero\Studio\23.0\CatalogRepository\VirtualTreeView-12\source 
+  -LEC:\Users\Public\Documents\Embarcadero\Studio\23.0\Bpl -LNC:\Users\Public\Documents\Embarcadero\Studio\23.0\Dcp -NSWinapi;System.Win;Data.Win;
+  Datasnap.Win;Web.Win;Soap.Win;Xml.Win;Bde;Vcl;Vcl.Imaging;Vcl.Touch;Vcl.Samples;Vcl.Shell;System;Xml;Data;Datasnap;Web;Soap; -O"c:\program files 
+  (x86)\embarcadero\studio\23.0\lib\Win32\release";C:\Users\giova\OneDrive\Documents\Embarcadero\Studio\23.0\Imports;
+  C:\Users\giova\OneDrive\Documents\Embarcadero\Studio\23.0\Imports\Win32;"c:\program files (x86)\embarcadero\studio\23.0\Imports";
+  C:\Users\Public\Documents\Embarcadero\Studio\23.0\Dcp;"c:\program files (x86)\embarcadero\studio\23.0\include";
+  C:\Users\giova\OneDrive\Documents\Embarcadero\Studio\23.0\CatalogRepository\ChatGPTWizard;
+  C:\Users\giova\OneDrive\Documents\Embarcadero\Studio\23.0\CatalogRepository\Python4Delphi-12\Source;
+  C:\Users\giova\OneDrive\Documents\Embarcadero\Studio\23.0\CatalogRepository\Python4Delphi-12\Source\vcl;
+  C:\Users\giova\OneDrive\Documents\Embarcadero\Studio\23.0\CatalogRepository\Python4Delphi-12\Source\fmx;
+  C:\Users\giova\OneDrive\Documents\Embarcadero\Studio\23.0\CatalogRepository\PythonEnvironments-12\src;
+  C:\Users\giova\OneDrive\Documents\Embarcadero\Studio\23.0\CatalogRepository\PythonEnvironments-12\src\AddOn;
+  C:\Users\giova\OneDrive\Documents\Embarcadero\Studio\23.0\CatalogRepository\PythonEnvironments-12\src\Embeddable;src\Embeddable\Res;
+  C:\Users\giova\OneDrive\Documents\Embarcadero\Studio\23.0\CatalogRepository\PythonEnvironments-12\src\Project;
+  C:\Users\giova\OneDrive\Documents\Embarcadero\Studio\23.0\CatalogRepository\PythonEnvironments-12\src\Project\IDE;
+  C:\Users\giova\OneDrive\Documents\Embarcadero\Studio\23.0\CatalogRepository\PythonEnvironments-12\src\Tools;
+  C:\Users\giova\OneDrive\Documents\Embarcadero\Studio\23.0\CatalogRepository\VirtualTreeView-12\source -R"c:\program files 
+  (x86)\embarcadero\studio\23.0\lib\Win32\release";C:\Users\giova\OneDrive\Documents\Embarcadero\Studio\23.0\Imports;
+  C:\Users\giova\OneDrive\Documents\Embarcadero\Studio\23.0\Imports\Win32;"c:\program files (x86)\embarcadero\studio\23.0\Imports";
+  C:\Users\Public\Documents\Embarcadero\Studio\23.0\Dcp;"c:\program files (x86)\embarcadero\studio\23.0\include";
+  C:\Users\giova\OneDrive\Documents\Embarcadero\Studio\23.0\CatalogRepository\ChatGPTWizard;
+  C:\Users\giova\OneDrive\Documents\Embarcadero\Studio\23.0\CatalogRepository\Python4Delphi-12\Source;
+  C:\Users\giova\OneDrive\Documents\Embarcadero\Studio\23.0\CatalogRepository\Python4Delphi-12\Source\vcl;
+  C:\Users\giova\OneDrive\Documents\Embarcadero\Studio\23.0\CatalogRepository\Python4Delphi-12\Source\fmx;
+  C:\Users\giova\OneDrive\Documents\Embarcadero\Studio\23.0\CatalogRepository\PythonEnvironments-12\src;
+  C:\Users\giova\OneDrive\Documents\Embarcadero\Studio\23.0\CatalogRepository\PythonEnvironments-12\src\AddOn;
+  C:\Users\giova\OneDrive\Documents\Embarcadero\Studio\23.0\CatalogRepository\PythonEnvironments-12\src\Embeddable;src\Embeddable\Res;
+  C:\Users\giova\OneDrive\Documents\Embarcadero\Studio\23.0\CatalogRepository\PythonEnvironments-12\src\Project;
+  C:\Users\giova\OneDrive\Documents\Embarcadero\Studio\23.0\CatalogRepository\PythonEnvironments-12\src\Project\IDE;
+  C:\Users\giova\OneDrive\Documents\Embarcadero\Studio\23.0\CatalogRepository\PythonEnvironments-12\src\Tools;
+  C:\Users\giova\OneDrive\Documents\Embarcadero\Studio\23.0\CatalogRepository\VirtualTreeView-12\source -U"c:\program files 
+  (x86)\embarcadero\studio\23.0\lib\Win32\release";C:\Users\giova\OneDrive\Documents\Embarcadero\Studio\23.0\Imports;
+  C:\Users\giova\OneDrive\Documents\Embarcadero\Studio\23.0\Imports\Win32;"c:\program files (x86)\embarcadero\studio\23.0\Imports";
+  C:\Users\Public\Documents\Embarcadero\Studio\23.0\Dcp;"c:\program files (x86)\embarcadero\studio\23.0\include";
+  C:\Users\giova\OneDrive\Documents\Embarcadero\Studio\23.0\CatalogRepository\ChatGPTWizard;
+  C:\Users\giova\OneDrive\Documents\Embarcadero\Studio\23.0\CatalogRepository\Python4Delphi-12\Source;
+  C:\Users\giova\OneDrive\Documents\Embarcadero\Studio\23.0\CatalogRepository\Python4Delphi-12\Source\vcl;
+  C:\Users\giova\OneDrive\Documents\Embarcadero\Studio\23.0\CatalogRepository\Python4Delphi-12\Source\fmx;
+  C:\Users\giova\OneDrive\Documents\Embarcadero\Studio\23.0\CatalogRepository\PythonEnvironments-12\src;
+  C:\Users\giova\OneDrive\Documents\Embarcadero\Studio\23.0\CatalogRepository\PythonEnvironments-12\src\AddOn;
+  C:\Users\giova\OneDrive\Documents\Embarcadero\Studio\23.0\CatalogRepository\PythonEnvironments-12\src\Embeddable;src\Embeddable\Res;
+  C:\Users\giova\OneDrive\Documents\Embarcadero\Studio\23.0\CatalogRepository\PythonEnvironments-12\src\Project;
+  C:\Users\giova\OneDrive\Documents\Embarcadero\Studio\23.0\CatalogRepository\PythonEnvironments-12\src\Project\IDE;
+  C:\Users\giova\OneDrive\Documents\Embarcadero\Studio\23.0\CatalogRepository\PythonEnvironments-12\src\Tools;
+  C:\Users\giova\OneDrive\Documents\Embarcadero\Studio\23.0\CatalogRepository\VirtualTreeView-12\source -K00400000 
+  -NBC:\Users\Public\Documents\Embarcadero\Studio\23.0\Dcp -NHC:\Users\Public\Documents\Embarcadero\Studio\23.0\hpp\Win32  BatalhaNaval.dpr   
+[dcc32 Hint] uBoardDraw.inc(957): H2077 Value assigned to 'St' never used
+[dcc32 Hint] uMain.pas(989): H2443 Inline function 'MessageDlg' has not been expanded because unit 'System.UITypes' is not specified in USES list
+Success
+Elapsed time: 00:00:01.0
